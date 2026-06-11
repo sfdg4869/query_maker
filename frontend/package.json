@@ -1,0 +1,30 @@
+{
+  "name": "query-maker-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config vite.config.mjs",
+    "build": "tsc --noEmit -p tsconfig.app.json && vite build --config vite.config.mjs",
+    "preview": "vite preview --config vite.config.mjs",
+    "test:e2e": "node ./tests/e2e/scripts/playwright-run.mjs test tests/e2e/mock",
+    "test:e2e:headed": "node ./tests/e2e/scripts/playwright-run.mjs test tests/e2e/mock --headed",
+    "test:e2e:ui": "node ./tests/e2e/scripts/playwright-run.mjs test tests/e2e/mock --ui",
+    "test:e2e:live": "node ./tests/e2e/scripts/playwright-run.mjs test tests/e2e/live --workers=1",
+    "test:e2e:install": "node ./tests/e2e/scripts/playwright-install.mjs chromium",
+    "test:e2e:report": "node ./tests/e2e/scripts/playwright-run.mjs show-report"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.2",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2"
+  }
+}

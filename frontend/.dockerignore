@@ -1,0 +1,7 @@
+.env
+node_modules/
+dist/
+dist-e2e/
+.playwright-browsers/
+playwright-report/
+test-results/
